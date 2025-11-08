@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Retro Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+                <label class="switch">
+                    <input class="toggle" type="checkbox"  onclick="myFunction()"/>
+                    <span class="slider"></span>
+                    <span class="card-side"></span>
+                  </label>
+            </ul>
+            
+        </nav>
+    </header>
+
+    <section id="home" class="section home">
+        <div class="container">
+            <h1 class="typing">Bem-vindo ao Meu Portfólio!</h1>
+            <p>Explore como em um jogo clássico!</p>
+        </div>
+    </section>
+
+    <section id="about" class="section about">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Sou um desenvolvedor front-end apaixonado por criar experiências web interativas. Com foco em HTML, CSS e JS, eu transformo ideias em realidades digitais, como em um jogo antigo onde cada nível é uma conquista.</p>
+            <a href="https://github.com/gabrieleiniz" target="_blank">Meu GitHub</a>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3 (incluindo Flexbox e Grid)</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Responsive Design</li>
+                <li>Bibliotecas como jQuery ou Vanilla JS</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2>Projetos</h2>
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <h3>Projeto 1</h3>
+                        <p> Site de antiguidades. Clique para ver mais.</p>
+                       <a class="open-modal" 
+                         href="https://github.com/gabrieleiniz/Site-e-commerce/blob/main/index.html" 
+                       target="_blank">
+                     Ver Detalhes
+                       </a>
+
+
+                    </div>
+                    <div class="carousel-item">
+
+           <h3>Projeto 2</h3>
+        <p>Site Tulen. Clique para ver mais.</p>
+      <a class="open-modal" 
+         href="https://github.com/gabrieleiniz/sitetulen" 
+         target="_blank">
+         Ver Detalhes
+      </a>
+
+                    </div>
+                  
+                </div>
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="contact-form">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" required>
+
+                <label for="phone">Telefone:</label>
+                <input type="text" id="phone" required placeholder="(99) 99999-9999">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Mensagem:</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Contato: dinizgabriel777@gmail.com | Telefone:(31) 98315-0897</p>
+    </footer>
+
+   
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+           
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
